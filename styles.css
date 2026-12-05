@@ -1,1 +1,67 @@
 /*  your css code here. If applicable */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 450px;
+}
+
+.hero img {
+  width: 72%;
+  height: 450px;
+  object-fit: cover;
+}
+
+.hero-content {
+  width: 28%;
+  padding: 30px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.hero-content h1 {
+  margin: 0 0 16px;
+  font-size: 32px;
+}
+
+.hero-content p {
+  margin: 0 0 14px;
+  font-size: 16px;
+  color: #444444;
+}
+
+.explore-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #e82920;
+  color: #ffffff;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero img,
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-content {
+    padding: 40px 20px;
+  }
+}
